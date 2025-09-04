@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Gate Pass Form</title>
+    <link rel="stylesheet" href="styles2.css">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: pink; /* Light gray background */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Make the page height equal to the viewport height */
+        }
+        .container {
+            background-color: #fff; /* White container background */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Add shadow for depth */
+            width: 400px; /* Adjust width as needed */
+        }
+        h1 {
+            text-align: center;
+            color: purple; /* Indigo color for heading */
+            font-family: algerian; /* Change font family */
+            font-size: 28px; /* Adjust font size */
+            margin-bottom: 20px; /* Increase space below the heading */
+        }
+        h2 {
+            text-align: center;
+            color: blue; /* Dark gray color for sub-heading */
+            margin-bottom: 20px; /* Increase space below the sub-heading */
+			font-family:cooper black
+        }
+        label {
+            font-weight: bold;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="date"],
+        input[type="time"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            box-sizing: border-box;
+            font-size: 16px; /* Adjust font size */
+            font-family: 'Roboto', sans-serif; /* Apply the same font as the body */
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            background-color: #007bff; /* Button color - blue */
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px; /* Adjust font size */
+            font-family: 'Roboto', sans-serif; /* Apply the same font as the body */
+            transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+        }
+        button:hover {
+            background-color: #0056b3; /* Darker blue on hover */
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>JACSICE</h1>
+        <h2>Gate Pass Form for Staff</h2>
+        <form id="gatePassForm" action="/submit_gate_pass" method="post">
+            <div class="form-group">
+                <label for="staffName">Staff Name:</label>
+                <input type="text" id="staffName" name="staffName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="timeOut">Time out:</label>
+                <input type="time" id="timeOut" name="timeOut" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="reason">Reason for Leaving:</label>
+                <textarea id="reason" name="reason" rows="4" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
